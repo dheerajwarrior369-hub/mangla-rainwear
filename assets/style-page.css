@@ -1,0 +1,49 @@
+/* MANGLA Rainwear · one page per style (built by tools/style_pages.py) */
+body.sp-body { background: #fff; color: var(--navy); }
+.sp { padding-top: 78px; }
+.sp a.card { text-decoration: none; }
+
+.sp__crumbs { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 var(--pad) 14px; font-size: 13px; color: var(--ink-soft); }
+.sp__crumbs a { color: var(--navy); font-weight: 600; text-decoration: none; }
+.sp__crumbs a:hover { color: var(--blue); }
+
+.sp__grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: start; border-top: 1px solid var(--line); }
+.sp__galwrap { position: relative; }
+.sp__gal { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: #fff; }
+.sp__gal img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; background: var(--tile); }
+.sp__count { display: none; }
+.sp__info { position: sticky; top: 70px; display: flex; flex-direction: column; padding: 34px clamp(22px, 3.6vw, 60px) 44px; }
+.sp__info .pd__name { font-size: clamp(34px, 3.4vw, 52px); }
+.sp__info .pd__btns .pill { height: 48px; }
+.sp__about { margin-top: 28px; font-size: 14.5px; line-height: 1.7; color: var(--ink-soft); max-width: 56ch; }
+.sp__dealer { margin-top: 14px; font-size: 14.5px; }
+.sp__dealer a { color: var(--blue); font-weight: 600; }
+
+.sp__more { padding-top: clamp(56px, 6vw, 96px); }
+.sp__morehead { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 0 var(--pad) clamp(16px, 2vw, 26px); }
+.sp__morehead h2 { font-size: clamp(28px, 3vw, 44px); }
+.sp__more .grid { grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); }
+
+.sp__pn { display: flex; justify-content: space-between; gap: 20px; padding: clamp(36px, 4vw, 56px) var(--pad); border-bottom: 1px solid var(--line); }
+.sp__pn a { color: var(--navy); text-decoration: none; font-size: clamp(18px, 1.6vw, 22px); font-weight: 600; letter-spacing: -0.02em; }
+.sp__pn a[rel="next"] { text-align: right; }
+.sp__pn a:hover { color: var(--blue); }
+.sp__pn small { display: block; margin-bottom: 4px; font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); }
+
+@media (max-width: 900px) {
+  .sp__grid { grid-template-columns: 1fr; }
+  .sp__info { position: static; }
+}
+@media (max-width: 760px) {
+  .sp { padding-top: 70px; }
+  .sp__gal { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; gap: 0; background: var(--tile); }
+  .sp__gal::-webkit-scrollbar { display: none; }
+  .sp__gal img { flex: none; width: 100%; height: min(150vw, 70svh); object-fit: contain; scroll-snap-align: start; }
+  .sp__count { display: block; position: absolute; right: 12px; bottom: 12px; padding: 5px 11px; border-radius: 999px; background: rgba(255,255,255,.92); font-size: 12px; font-weight: 600; color: var(--navy); }
+  .sp__info { padding: 24px 18px 10px; }
+  .sp__more .grid { grid-template-columns: repeat(2, 1fr); }
+  .sp__morehead { flex-direction: column; gap: 6px; }
+}
+
+.sp__gal .noph { position: relative; grid-column: 1 / -1; aspect-ratio: 4 / 3; }
+@media (max-width: 760px) { .sp__gal .noph { flex: none; width: 100%; aspect-ratio: auto; height: min(100vw, 60svh); } }
