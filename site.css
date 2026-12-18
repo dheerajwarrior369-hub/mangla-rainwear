@@ -238,3 +238,5 @@ html { overflow-x: clip; }
 .wafab svg { width: 30px; height: 30px; fill: currentColor; }
 @media (max-width: 760px) { .wafab { width: 54px; height: 54px; } }
 .foot { padding-right: 78px; } @media (max-width: 760px) { .foot { padding-right: 0; padding-bottom: 64px; } }
+.social__a svg.st { fill: none; stroke: currentColor; stroke-width: 2; }
+.social__soon { cursor: default; }
