@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="scrollcraft.css">
-<link rel="stylesheet" href="site.css?v=20261219">
+<link rel="stylesheet" href="site.css?v=20261219b">
 <link rel="preload" as="image" href="assets/life/hero.webp" media="(min-width: 761px)">
 <link rel="preload" as="image" href="assets/life/hero-m.webp" media="(max-width: 760px)">
 <!--LDJSON-->
@@ -176,29 +176,41 @@
   <div class="more" id="moreWrap" hidden><button class="pill pill--line" id="more" type="button">Show all <span id="moreN"></span> styles</button></div>
 </section>
 
-<!-- 4b · ABOUT US -->
+<!-- 4b · ABOUT US: yellow band, statement type, the client's own film with a swinging hang tag -->
 <section class="about" id="about" aria-labelledby="about-h">
-  <div class="about__copy" data-sc-in>
-    <h2 id="about-h">About us</h2>
-    <p>Mangla Industries makes MANGLA rainwear in Bahadurgarh, Haryana. Rain suits, long coats, ponchos, PVC suits, kids rainwear and reflective workwear, all under one name: <b>Barish ka Asli Sathi.</b></p>
-    <p>Every style carries its own model number and comes packed by the box, straight from our factory to shops and dealers.</p>
-    <ul class="about__pts">
-      <li><b>77</b> styles in the 2026–27 range</li>
-      <li><b>For</b> men, ladies and kids</li>
-      <li><b>Bahadurgarh</b> head office and factory</li>
-    </ul>
-    <div class="about__btns">
-      <a class="pill pill--yellow" href="#catalogue">See the range</a>
-      <a class="pill pill--line" href="https://wa.me/919050666063?text=Namaste%2C%20mujhe%20MANGLA%20Rainwear%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">WhatsApp us</a>
+  <div class="about__in">
+    <div class="about__copy">
+      <p class="about__kicker" data-sc-in>About Mangla Industries</p>
+      <h2 id="about-h" class="about__h" data-sc-in>Made in Bahadurgarh. <span class="about__h-soft">Packed by the box, straight to your shop.</span></h2>
+      <p class="about__lede" data-sc-in>Mangla Industries makes MANGLA rainwear in Bahadurgarh, Haryana: rain suits, long coats, ponchos, PVC suits, kids rainwear and reflective workwear, all under one name, <b>Barish ka Asli Sathi.</b> Every style carries its own model number, so ordering is as simple as sending us the number.</p>
+      <dl class="about__stats" data-sc-in>
+        <div><dt>Styles in the <span class="nw">2026–27</span> range</dt><dd>77</dd></div>
+        <div><dt>Ranges: men, ladies, kids</dt><dd>3</dd></div>
+        <div><dt>Head office and factory</dt><dd class="about__place">Bahadurgarh</dd></div>
+      </dl>
+      <div class="about__btns" data-sc-in>
+        <a class="pill pill--navy" href="#catalogue">See the range</a>
+        <a class="pill pill--line" href="https://wa.me/919050666063?text=Namaste%2C%20mujhe%20MANGLA%20Rainwear%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">WhatsApp us</a>
+      </div>
     </div>
+    <figure class="about__film">
+      <div class="about__back" aria-hidden="true"></div>
+      <div class="about__frame">
+        <video class="about__video" src="assets/video/about.mp4" poster="assets/video/about-poster.jpg" muted loop playsinline preload="metadata" width="478" height="850" aria-label="Model showing the zip, hood drawcord and hem toggle of the MANGLA Grey Black Panel rain suit"></video>
+        <button class="about__toggle" type="button" aria-label="Pause video" aria-pressed="false"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+      </div>
+      <figcaption class="about__tag">
+        <a href="styles/grey-black-panel-mgf-157/">
+          <span class="about__tag-hole" aria-hidden="true"></span>
+          <span class="about__tag-brand">MANGLA</span>
+          <span class="about__tag-ref">MGF-157</span>
+          <span class="about__tag-name">Grey Black Panel rain suit</span>
+          <span class="about__tag-go">See this style <span aria-hidden="true">→</span></span>
+        </a>
+      </figcaption>
+    </figure>
   </div>
-  <figure class="about__film">
-    <div class="about__frame">
-      <video class="about__video" src="assets/video/about.mp4" poster="assets/video/about-poster.jpg" muted loop playsinline preload="metadata" width="478" height="850" aria-label="Model showing the zip, hood drawcord and hem toggle of the MANGLA Grey Black Panel rain suit"></video>
-      <button class="about__toggle" type="button" aria-label="Pause video" aria-pressed="false"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
-    </div>
-    <figcaption><a href="styles/grey-black-panel-mgf-157/">Grey Black Panel rain suit</a> · MGF-157</figcaption>
-  </figure>
+  <div class="about__band" aria-hidden="true"><div class="about__track"><span>Rain suits</span><span>Long coats</span><span>Ponchos</span><span>PVC suits</span><span>Kids rainwear</span><span>Reflective workwear</span><span>Rain suits</span><span>Long coats</span><span>Ponchos</span><span>PVC suits</span><span>Kids rainwear</span><span>Reflective workwear</span></div></div>
 </section>
 
 <!-- 5 · DEALERS -->
@@ -270,12 +282,19 @@
 <script src="scrollcraft.js"></script>
 <script src="site.js"></script>
 <script>
-(()=>{const v=document.querySelector('.about__video'),b=document.querySelector('.about__toggle');if(!v)return;
+(()=>{const sec=document.getElementById('about');if(!sec)return;
+const v=sec.querySelector('.about__video'),b=sec.querySelector('.about__toggle');
 let user=false;const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const set=p=>{b.setAttribute('aria-pressed',p?'true':'false');b.setAttribute('aria-label',p?'Play video':'Pause video');b.classList.toggle('is-paused',p)};
 if(rm){user=true;set(true)}
-new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!user){v.play().catch(()=>set(true))}else if(!e.isIntersecting){v.pause()}}),{threshold:.35}).observe(v);
-b.addEventListener('click',()=>{if(v.paused){user=false;v.play();set(false)}else{user=true;v.pause();set(true)}});})();
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!user){v.play().catch(()=>set(true))}else if(!e.isIntersecting){v.pause()}}),{threshold:.3}).observe(v);
+b.addEventListener('click',()=>{if(v.paused){user=false;v.play();set(false)}else{user=true;v.pause();set(true)}});
+/* depth + hang tag: scroll progress through the section drives --ap (0 → 1) */
+if(rm)return;let on=false,raf=0;
+const tick=()=>{raf=0;const r=sec.getBoundingClientRect(),h=innerHeight;const p=Math.min(1,Math.max(0,(h-r.top)/(h+r.height)));sec.style.setProperty('--ap',p.toFixed(4))};
+const req=()=>{if(on&&!raf)raf=requestAnimationFrame(tick)};
+new IntersectionObserver(es=>{on=es[0].isIntersecting;req()}).observe(sec);
+addEventListener('scroll',req,{passive:true});addEventListener('resize',req);})();
 </script>
 </body>
 </html>
