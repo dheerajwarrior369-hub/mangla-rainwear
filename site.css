@@ -240,3 +240,26 @@ html { overflow-x: clip; }
 .foot { padding-right: 78px; } @media (max-width: 760px) { .foot { padding-right: 0; padding-bottom: 64px; } }
 .social__a svg.st { fill: none; stroke: currentColor; stroke-width: 2; }
 .social__soon { cursor: default; }
+
+/* ---------- 4b ABOUT US (preview) ---------- */
+.about { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: center; gap: clamp(28px, 5vw, 80px);
+  background: #fff; padding: clamp(70px, 8vw, 120px) clamp(22px, 6vw, 96px); }
+.about__copy h2 { font-size: clamp(38px, 4.4vw, 66px); }
+.about__copy > p { margin-top: 20px; max-width: 46ch; font-size: 17px; line-height: 1.6; color: var(--ink-soft); }
+.about__copy > p b { color: var(--navy); font-weight: 700; }
+.about__pts { list-style: none; padding: 0; margin: 28px 0 0; border-top: 1px solid var(--line); max-width: 480px; }
+.about__pts li { display: grid; grid-template-columns: 130px 1fr; gap: 10px; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 16px; color: var(--ink-soft); }
+.about__pts b { font-weight: 700; color: var(--navy); }
+.about__btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 30px; }
+.about__film { margin: 0; justify-self: center; width: min(100%, 380px); }
+.about__frame { position: relative; aspect-ratio: 478 / 850; border-radius: 28px; overflow: hidden; background: var(--tile);
+  box-shadow: 0 24px 60px -20px rgba(19,36,74,.35), 0 4px 14px rgba(19,36,74,.10); }
+.about__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.about__toggle { position: absolute; right: 12px; bottom: 12px; width: 40px; height: 40px; border-radius: 999px; display: grid; place-items: center;
+  background: rgba(255,255,255,.78); color: var(--navy); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 2px 8px rgba(10,20,40,.18); }
+.about__toggle svg { width: 18px; height: 18px; fill: currentColor; }
+.about__toggle .i-play, .about__toggle.is-paused .i-pause { display: none; }
+.about__toggle.is-paused .i-play { display: block; }
+.about__film figcaption { margin-top: 14px; text-align: center; font-size: 14px; color: var(--ink-soft); }
+.about__film figcaption a { color: var(--navy); font-weight: 600; text-decoration: underline; text-decoration-color: var(--yellow); text-decoration-thickness: 3px; text-underline-offset: 5px; }
+@media (max-width: 860px) { .about { grid-template-columns: 1fr; } .about__pts li { grid-template-columns: 112px 1fr; } .about__film { width: min(78vw, 340px); } }

@@ -45,7 +45,8 @@
     <a href="#catalogue" data-go="cat:suit">Rain Suits</a>
     <a href="#catalogue" data-go="cat:poncho">Ponchos</a>
     <a href="#catalogue" data-go="cat:hivis,work">Workwear</a>
-    <a href="#dealers">Dealers</a>
+    <a href="#about">About</a>
+<a href="#dealers">Dealers</a>
     <a href="#contact">Contact</a>
   </nav>
   <div class="nav__end">
@@ -64,7 +65,8 @@
   <a href="#catalogue" data-go="cat:poncho">Ponchos</a>
   <a href="#catalogue" data-go="cat:hivis,work">Reflective &amp; Workwear</a>
   <a href="#catalogue">Full catalogue</a>
-  <a href="#dealers">For dealers</a>
+  <a href="#about">About us</a>
+<a href="#dealers">For dealers</a>
   <a href="#contact">Contact</a>
 </div>
 
@@ -174,6 +176,31 @@
   <div class="more" id="moreWrap" hidden><button class="pill pill--line" id="more" type="button">Show all <span id="moreN"></span> styles</button></div>
 </section>
 
+<!-- 4b · ABOUT US -->
+<section class="about" id="about" aria-labelledby="about-h">
+  <div class="about__copy" data-sc-in>
+    <h2 id="about-h">About us</h2>
+    <p>Mangla Industries makes MANGLA rainwear in Bahadurgarh, Haryana. Rain suits, long coats, ponchos, PVC suits, kids rainwear and reflective workwear, all under one name: <b>Barish ka Asli Sathi.</b></p>
+    <p>Every style carries its own model number and comes packed by the box, straight from our factory to shops and dealers.</p>
+    <ul class="about__pts">
+      <li><b>77</b> styles in the 2026–27 range</li>
+      <li><b>For</b> men, ladies and kids</li>
+      <li><b>Bahadurgarh</b> head office and factory</li>
+    </ul>
+    <div class="about__btns">
+      <a class="pill pill--yellow" href="#catalogue">See the range</a>
+      <a class="pill pill--line" href="https://wa.me/919050666063?text=Namaste%2C%20mujhe%20MANGLA%20Rainwear%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">WhatsApp us</a>
+    </div>
+  </div>
+  <figure class="about__film">
+    <div class="about__frame">
+      <video class="about__video" src="assets/video/about.mp4" poster="assets/video/about-poster.jpg" muted loop playsinline preload="metadata" width="478" height="850" aria-label="Model showing the zip, hood drawcord and hem toggle of the MANGLA Grey Black Panel rain suit"></video>
+      <button class="about__toggle" type="button" aria-label="Pause video" aria-pressed="false"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+    </div>
+    <figcaption><a href="styles/grey-black-panel-mgf-157/">Grey Black Panel rain suit</a> · MGF-157</figcaption>
+  </figure>
+</section>
+
 <!-- 5 · DEALERS -->
 <section class="dealers" id="dealers" aria-labelledby="deal-h">
   <div class="dealers__img"><img src="assets/life/shop.webp" alt="Shopkeeper at his counter holding up a packed navy rain suit, with racks of raincoats behind him" loading="lazy" width="900" height="1282"></div>
@@ -242,5 +269,13 @@
 <script src="assets/data.js"></script>
 <script src="scrollcraft.js"></script>
 <script src="site.js"></script>
+<script>
+(()=>{const v=document.querySelector('.about__video'),b=document.querySelector('.about__toggle');if(!v)return;
+let user=false;const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const set=p=>{b.setAttribute('aria-pressed',p?'true':'false');b.setAttribute('aria-label',p?'Play video':'Pause video');b.classList.toggle('is-paused',p)};
+if(rm){user=true;set(true)}
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!user){v.play().catch(()=>set(true))}else if(!e.isIntersecting){v.pause()}}),{threshold:.35}).observe(v);
+b.addEventListener('click',()=>{if(v.paused){user=false;v.play();set(false)}else{user=true;v.pause();set(true)}});})();
+</script>
 </body>
 </html>
